@@ -87,7 +87,7 @@ While built for creators, we are proud of our robust engineering:
 ## 🔗 Links
 
 *   **Official Website**: [https://aivideohub.io](https://aivideohub.io)
-*   **Live Demo**: [Try it now](https://aivideohub.io/demo)
+*   **Live Demo**: [Try it now](https://aivideohub.io/ai-video-assets)
 *   **Documentation**: [Docs](https://docs.aivideohub.io)
 
 ---
